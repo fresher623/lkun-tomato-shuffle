@@ -59,3 +59,7 @@ Windows 上本项目中文路径会导致 Gradle 测试进程读取 UTF-8 参数
 ## 目录
 
 `app` 为安卓 UI 和文件处理，`core` 为可独立测试的像素算法，`scripts` 为构建和对照向量脚本，`docs` 为验证记录，`PLAN.md` 为原开发计划。
+
+## 许可证
+
+本项目的原创代码采用 [GNU General Public License v3.0](LICENSE)。Gilbert 曲线实现及其他第三方组件的许可和版权声明见 [第三方许可说明](THIRD_PARTY_NOTICES.md)。
